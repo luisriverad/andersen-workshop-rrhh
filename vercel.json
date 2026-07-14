@@ -1,0 +1,5 @@
+{
+  "installCommand": "cd workshop-rrhh-ts && npm install",
+  "buildCommand": "cd workshop-rrhh-ts && npm run build",
+  "outputDirectory": "workshop-rrhh-ts/dist"
+}
