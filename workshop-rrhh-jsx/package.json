@@ -1,0 +1,20 @@
+{
+  "name": "workshop-rrhh",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Workshop · Rentabilidad del Recurso Humano — diagnóstico ejecutivo en vivo (JSX)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}
